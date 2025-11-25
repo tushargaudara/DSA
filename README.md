@@ -1,0 +1,2 @@
+📚 DSA Daily Progress
+This repository contains my daily DSA practice and problem-solving journey, where I consistently solve coding questions across topics like arrays, strings, linked lists, recursion, trees, graphs, and dynamic programming. All solutions are written in C++, organized by topic, and updated regularly to track my growth, improve logic building, and strengthen my fundamentals for competitive programming and SDE interviews.
